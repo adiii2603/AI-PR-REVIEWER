@@ -1,0 +1,3 @@
+- Update GROQ_API_BASE in app/groq_client.py if Groq publishes a different base URL.
+- For production, make sure to rotate keys and add logging/monitoring.
+- If you need help mapping diff 'position' values for very large patches, I can add a more advanced parser.
